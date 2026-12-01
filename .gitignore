@@ -1,1 +1,8 @@
 .env
+.venv/
+venv/
+First_agent_template/
+__pycache__/
+*.pyc
+.env
+.DS_Store
